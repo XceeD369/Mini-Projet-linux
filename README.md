@@ -1,5 +1,5 @@
 # Mini-Projet Linux - Automatisation de la creation des comptes etudiants et sauvegarde
-Realise par : El Morabet Mohamed Amine
+Realise par : El Morabet Mohamed Amine  |
 Filiere : LST-IDAI (FST Tanger)
 
 ## Fichiers
