@@ -6,4 +6,5 @@ Filiere : LST-IDAI (FST Tanger)
 - etudiants.csv : liste des etudiants pour le test
 - creer_comptes.sh : creation des comptes, groupes et dossiers partages
 - sauvegarde_homes.sh : sauvegarde quotidienne avec cron (7 archives max)
-- supprimer_comptes.sh : archivage puis suppression des comptes
+- supprimer_comptes.sh : archivage du /home puis suppression des comptes
+  
